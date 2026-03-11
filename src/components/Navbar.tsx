@@ -10,9 +10,9 @@ export default function Navbar() {
       <div className="max-w-[1200px] mx-auto px-6 h-[72px] flex items-center justify-between">
 
         {/* Logo */}
-        <Link to="/" className="flex items-center gap-2 group">
-          <span className="w-5 h-5 bg-accent rounded-[4px] rotate-45 group-hover:rotate-[135deg] transition-transform duration-300" />
-          <span className="text-[22px] font-semibold tracking-tight text-ink">VexAI</span>
+        <Link to="/" className="flex items-center gap-1.5 group">
+          <img src="/images/vexai-logo.png" alt="VexAI" className="h-4 w-auto" />
+          <span className="text-[20px] font-semibold tracking-tight text-ink">VexAI</span>
         </Link>
 
         {/* Desktop links */}

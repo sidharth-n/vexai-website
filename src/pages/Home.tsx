@@ -58,22 +58,22 @@ export default function Home() {
       <Navbar />
 
       {/* ─── HERO ─── */}
-      <section className="min-h-screen flex flex-col items-center justify-center px-6 pt-[72px] relative">
+      <section className="min-h-[100svh] flex flex-col items-center justify-center px-5 sm:px-6 pt-[72px] relative">
         <div className="max-w-[800px] mx-auto text-center">
-          <h1 className="font-serif text-[clamp(36px,6vw,72px)] leading-[1.1] tracking-[-0.02em] text-ink mb-8">
+          <h1 className="font-serif text-[clamp(32px,6vw,72px)] leading-[1.1] tracking-[-0.02em] text-ink mb-6 sm:mb-8">
             Transforming software companies{' '}
             <br className="hidden sm:block" />
             for an <em>AI-powered</em> future.
           </h1>
 
-          <p className="text-[clamp(16px,2vw,19px)] text-ink-light leading-relaxed max-w-[560px] mx-auto mb-12">
+          <p className="text-[clamp(15px,2vw,19px)] text-ink-light leading-relaxed max-w-[560px] mx-auto mb-8 sm:mb-12">
             VexAI acquires exceptional apps and SaaS businesses, invests in their growth, and improves them for the long term.
           </p>
 
-          <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
+          <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center items-center">
             <Link
               to="/contact"
-              className="px-7 py-3.5 bg-accent text-white font-medium rounded-md hover:bg-accent-hover transition-colors text-[15px]"
+              className="w-full sm:w-auto text-center px-7 py-3.5 bg-accent text-white font-medium rounded-md hover:bg-accent-hover transition-colors text-[15px]"
             >
               Sell Your Business
             </Link>
@@ -88,7 +88,7 @@ export default function Home() {
 
         <a
           href="#what-we-do"
-          className="absolute bottom-10 left-1/2 -translate-x-1/2 text-ink-muted hover:text-ink transition-colors animate-bounce"
+          className="absolute bottom-8 sm:bottom-10 left-1/2 -translate-x-1/2 text-ink-muted hover:text-ink transition-colors animate-bounce"
           aria-label="Scroll down"
         >
           <ChevronDown size={24} />
@@ -96,54 +96,54 @@ export default function Home() {
       </section>
 
       {/* ─── WHAT WE DO ─── */}
-      <section id="what-we-do" className="py-[120px] md:py-[160px] px-6">
+      <section id="what-we-do" className="py-20 md:py-[160px] px-5 sm:px-6">
         <div className="max-w-[640px] mx-auto text-center">
-          <span className="text-[12px] font-semibold tracking-[0.15em] uppercase text-ink-muted mb-6 block">
+          <span className="text-[11px] sm:text-[12px] font-semibold tracking-[0.15em] uppercase text-ink-muted mb-4 sm:mb-6 block">
             What We Do
           </span>
-          <h2 className="font-serif text-[clamp(28px,4vw,44px)] leading-[1.15] text-ink mb-8">
+          <h2 className="font-serif text-[clamp(26px,4vw,44px)] leading-[1.15] text-ink mb-6 sm:mb-8">
             Long-term owners, hands-on operators.
           </h2>
-          <p className="text-[17px] text-ink-light leading-[1.7]">
+          <p className="text-[15px] sm:text-[17px] text-ink-light leading-[1.7]">
             We acquire software businesses and deploy dedicated cross-functional teams — product, engineering, design, and growth — to work on multiple fronts simultaneously. We analyze, implement AI where it matters, and grow the business with speed and precision.
           </p>
         </div>
       </section>
 
       {/* ─── WHY FOUNDERS CHOOSE US ─── */}
-      <section id="process" className="py-[120px] md:py-[160px] px-6 bg-cream-dark/50">
+      <section id="process" className="py-20 md:py-[160px] px-5 sm:px-6 bg-cream-dark/50">
         <div className="max-w-[1100px] mx-auto">
-          <div className="text-center mb-16 md:mb-20">
-            <span className="text-[12px] font-semibold tracking-[0.15em] uppercase text-ink-muted mb-6 block">
+          <div className="text-center mb-10 md:mb-20">
+            <span className="text-[11px] sm:text-[12px] font-semibold tracking-[0.15em] uppercase text-ink-muted mb-4 sm:mb-6 block">
               Why Founders Choose Us
             </span>
-            <h2 className="font-serif text-[clamp(28px,4vw,44px)] leading-[1.15] text-ink mb-6">
+            <h2 className="font-serif text-[clamp(26px,4vw,44px)] leading-[1.15] text-ink mb-4 sm:mb-6">
               A home for what you've built.
             </h2>
-            <p className="text-[17px] text-ink-light max-w-[520px] mx-auto leading-relaxed">
+            <p className="text-[15px] sm:text-[17px] text-ink-light max-w-[520px] mx-auto leading-relaxed">
               If you care about your product and your users, you want an owner who does too.
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-12 md:gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-8">
             <div className="text-center md:text-left">
-              <div className="text-accent font-serif text-[28px] mb-4">01</div>
-              <h3 className="text-[18px] font-semibold text-ink mb-3">Straightforward Process</h3>
-              <p className="text-[15px] text-ink-light leading-relaxed">
+              <div className="text-accent font-serif text-[24px] sm:text-[28px] mb-3 sm:mb-4">01</div>
+              <h3 className="text-[16px] sm:text-[18px] font-semibold text-ink mb-2 sm:mb-3">Straightforward Process</h3>
+              <p className="text-[14px] sm:text-[15px] text-ink-light leading-relaxed">
                 Clear communication and a transparent process from first conversation to close. No drawn-out timelines, no games.
               </p>
             </div>
             <div className="text-center md:text-left">
-              <div className="text-accent font-serif text-[28px] mb-4">02</div>
-              <h3 className="text-[18px] font-semibold text-ink mb-3">Respect for Your Work</h3>
-              <p className="text-[15px] text-ink-light leading-relaxed">
+              <div className="text-accent font-serif text-[24px] sm:text-[28px] mb-3 sm:mb-4">02</div>
+              <h3 className="text-[16px] sm:text-[18px] font-semibold text-ink mb-2 sm:mb-3">Respect for Your Work</h3>
+              <p className="text-[14px] sm:text-[15px] text-ink-light leading-relaxed">
                 We honor the product you built, the customers who trust it, and the team behind it. No strip-and-flip.
               </p>
             </div>
             <div className="text-center md:text-left">
-              <div className="text-accent font-serif text-[28px] mb-4">03</div>
-              <h3 className="text-[18px] font-semibold text-ink mb-3">Long-term Stewardship</h3>
-              <p className="text-[15px] text-ink-light leading-relaxed">
+              <div className="text-accent font-serif text-[24px] sm:text-[28px] mb-3 sm:mb-4">03</div>
+              <h3 className="text-[16px] sm:text-[18px] font-semibold text-ink mb-2 sm:mb-3">Long-term Stewardship</h3>
+              <p className="text-[14px] sm:text-[15px] text-ink-light leading-relaxed">
                 Ongoing investment and care to help the business thrive for years to come. We buy to keep, not to flip.
               </p>
             </div>
@@ -152,24 +152,24 @@ export default function Home() {
       </section>
 
       {/* ─── PROPRIETARY TECHNOLOGIES ─── */}
-      <section className="py-[100px] md:py-[140px] px-6 bg-[#0A0A0A]">
+      <section className="py-16 md:py-[140px] px-4 sm:px-6 bg-[#0A0A0A]">
         <div className="max-w-[900px] mx-auto">
-          <h2 className="font-serif text-[clamp(28px,4vw,40px)] leading-[1.15] text-white text-center mb-16">
+          <h2 className="font-serif text-[clamp(24px,4vw,40px)] leading-[1.15] text-white text-center mb-8 md:mb-16">
             Proprietary technologies
           </h2>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
+          <div className="grid grid-cols-2 gap-3 sm:gap-5">
             {tools.map((tool) => (
               <div
                 key={tool.name}
-                className="bg-[#111111] rounded-2xl border border-white/[0.06] overflow-hidden hover:border-white/[0.12] transition-colors group"
+                className="bg-[#111111] rounded-xl sm:rounded-2xl border border-white/[0.06] overflow-hidden hover:border-white/[0.12] transition-colors group"
               >
-                <div className="px-6 pt-6 pb-2">
-                  <h3 className="font-serif text-[22px] text-white italic">{tool.name}</h3>
-                  <p className="text-[13px] text-white/50 mt-1">{tool.desc}</p>
+                <div className="px-3 pt-3 pb-1 sm:px-6 sm:pt-6 sm:pb-2">
+                  <h3 className="font-serif text-[16px] sm:text-[22px] text-white italic">{tool.name}</h3>
+                  <p className="text-[11px] sm:text-[13px] text-white/50 mt-0.5 sm:mt-1 leading-snug">{tool.desc}</p>
                 </div>
-                <div className="px-6 pb-6">
-                  <div className="aspect-[4/3] rounded-xl overflow-hidden">
+                <div className="px-3 pb-3 sm:px-6 sm:pb-6">
+                  <div className="aspect-square sm:aspect-[4/3] rounded-lg sm:rounded-xl overflow-hidden">
                     <img
                       src={tool.img}
                       alt={tool.name}
@@ -184,26 +184,26 @@ export default function Home() {
       </section>
 
       {/* ─── INSIGHTS & RESOURCES ─── */}
-      <section className="py-[120px] md:py-[160px] px-6">
+      <section className="py-20 md:py-[160px] px-5 sm:px-6">
         <div className="max-w-[1100px] mx-auto">
-          <div className="flex flex-col md:flex-row md:items-end md:justify-between mb-16">
+          <div className="flex flex-col md:flex-row md:items-end md:justify-between mb-10 md:mb-16">
             <div>
-              <span className="text-[12px] font-semibold tracking-[0.15em] uppercase text-ink-muted mb-6 block">
+              <span className="text-[11px] sm:text-[12px] font-semibold tracking-[0.15em] uppercase text-ink-muted mb-4 sm:mb-6 block">
                 Insights & Resources
               </span>
-              <h2 className="font-serif text-[clamp(28px,4vw,44px)] leading-[1.15] text-ink">
+              <h2 className="font-serif text-[clamp(26px,4vw,44px)] leading-[1.15] text-ink">
                 Knowledge &amp; News
               </h2>
             </div>
             <Link
               to="/blog"
-              className="mt-4 md:mt-0 text-[15px] text-ink-light hover:text-accent transition-colors font-medium flex items-center gap-1"
+              className="mt-3 md:mt-0 text-[14px] sm:text-[15px] text-ink-light hover:text-accent transition-colors font-medium flex items-center gap-1"
             >
               View all articles <ArrowRight size={16} />
             </Link>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 sm:gap-8">
             {articles.map((article) => (
               <Link
                 key={article.slug}
@@ -236,23 +236,23 @@ export default function Home() {
       </section>
 
       {/* ─── CTA BAND ─── */}
-      <section className="py-[120px] md:py-[160px] px-6 bg-ink">
+      <section className="py-20 md:py-[160px] px-5 sm:px-6 bg-ink">
         <div className="max-w-[600px] mx-auto text-center">
-          <h2 className="font-serif text-[clamp(28px,4vw,44px)] leading-[1.15] text-white mb-6">
+          <h2 className="font-serif text-[clamp(26px,4vw,44px)] leading-[1.15] text-white mb-4 sm:mb-6">
             Ready to explore what's next?
           </h2>
-          <p className="text-[17px] text-[#9A9A8A] leading-relaxed mb-10">
+          <p className="text-[15px] sm:text-[17px] text-[#9A9A8A] leading-relaxed mb-8 sm:mb-10">
             Every conversation is confidential. No obligation.
           </p>
           <Link
             to="/contact"
-            className="inline-block px-7 py-3.5 bg-accent text-white font-medium rounded-md hover:bg-accent-hover transition-colors text-[15px]"
+            className="inline-block w-full sm:w-auto text-center px-7 py-3.5 bg-accent text-white font-medium rounded-md hover:bg-accent-hover transition-colors text-[15px]"
           >
             Start a Conversation →
           </Link>
-          <p className="mt-6 text-[14px] text-[#6A6A5A]">
+          <p className="mt-5 sm:mt-6 text-[13px] sm:text-[14px] text-[#6A6A5A]">
             <a href="mailto:hello@vexai.app" className="hover:text-white transition-colors">hello@vexai.app</a>
-            <span className="mx-3">·</span>
+            <span className="mx-2 sm:mx-3">·</span>
             Response within 24 hours
           </p>
         </div>
@@ -261,8 +261,8 @@ export default function Home() {
       {/* ─── FOOTER ─── */}
       <footer className="py-12 px-6 border-t border-line">
         <div className="max-w-[1100px] mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
-          <div className="flex items-center gap-2">
-            <span className="w-4 h-4 bg-accent rounded-[3px] rotate-45" />
+          <div className="flex items-center gap-1.5">
+            <img src="/images/vexai-logo.png" alt="VexAI" className="h-4 w-auto" />
             <span className="text-[16px] font-semibold text-ink">VexAI</span>
           </div>
 
