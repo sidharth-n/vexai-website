@@ -1,6 +1,7 @@
 import { ChevronDown, ArrowRight } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import Navbar from '../components/Navbar'
+import { blogPosts } from '../data/blogPosts'
 
 const tools = [
   {
@@ -22,33 +23,6 @@ const tools = [
     name: 'Atlas',
     desc: 'Market intelligence & opportunity mapping',
     img: '/images/tool-atlas.png',
-  },
-]
-
-const articles = [
-  {
-    slug: 'what-happens-after-acquisition',
-    title: 'What Happens to Your App After an Acquisition?',
-    excerpt: 'Most founders worry about what comes next. Here\'s how we approach transition, continuity, and long-term product investment.',
-    date: 'Mar 2026',
-    cover: '/images/blog-acquisition.png',
-    tag: 'Insights',
-  },
-  {
-    slug: 'how-we-value-software-businesses',
-    title: 'How We Think About Valuing Software Businesses',
-    excerpt: 'Revenue multiples are only part of the story. We look at product quality, user loyalty, and untapped potential.',
-    date: 'Feb 2026',
-    cover: '/images/blog-valuation.png',
-    tag: 'Process',
-  },
-  {
-    slug: 'ai-opportunity-undermonetized-apps',
-    title: 'The AI Opportunity in Undermonetized Apps',
-    excerpt: 'Thousands of well-built apps are leaving money on the table. AI can unlock growth that wasn\'t possible two years ago.',
-    date: 'Jan 2026',
-    cover: '/images/blog-ai.png',
-    tag: 'Thesis',
   },
 ]
 
@@ -204,7 +178,7 @@ export default function Home() {
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 sm:gap-8">
-            {articles.map((article) => (
+            {blogPosts.map((article) => (
               <Link
                 key={article.slug}
                 to={`/blog/${article.slug}`}
@@ -273,7 +247,9 @@ export default function Home() {
             <a href="mailto:hello@vexai.app" className="hover:text-ink transition-colors">Contact</a>
           </div>
 
-          <p className="text-[13px] text-ink-muted">
+          <p className="text-[13px] text-ink-muted text-center md:text-right leading-snug">
+            VexAI LLC · 2218 Jackson Blvd, Suite 5, Rapid City, SD 57702
+            <br />
             © 2024–{new Date().getFullYear()} VexAI LLC
           </p>
         </div>
