@@ -178,7 +178,7 @@ export default function Home() {
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 sm:gap-8">
-            {blogPosts.map((article) => (
+            {[...blogPosts].sort((a, b) => b.dateISO.localeCompare(a.dateISO)).slice(0, 3).map((article) => (
               <Link
                 key={article.slug}
                 to={`/blog/${article.slug}`}

@@ -32,7 +32,7 @@ export default function Blog() {
         {/* Articles */}
         <section className="pb-24 px-6">
           <div className="max-w-[800px] mx-auto flex flex-col gap-12">
-            {blogPosts.map((post) => (
+            {[...blogPosts].sort((a, b) => b.dateISO.localeCompare(a.dateISO)).map((post) => (
               <Link
                 key={post.slug}
                 to={`/blog/${post.slug}`}

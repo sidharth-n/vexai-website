@@ -297,4 +297,177 @@ This intersection — accessible AI + available products + experienced operators
 *If you've built a product you're proud of but feel you've hit a ceiling, we should talk. We're actively looking for applications where AI can unlock the next chapter of growth. [Let's connect](/contact).*
     `,
   },
+  {
+    slug: 'cold-email-strategies-that-actually-work-in-2026',
+    title: 'Cold Email Strategies That Actually Work in 2026',
+    excerpt:
+      `The rules have changed. Here's what we've learned about deliverability, signal-based targeting, and writing emails that get replies — not spam complaints.`,
+    date: 'Mar 14, 2026',
+    dateISO: '2026-03-14',
+    cover: '/images/blog-cold-email.png',
+    tag: 'Playbook',
+    readTime: '12 min read',
+    content: `
+Cold email isn't dead. But the version of cold email most people are still running — blast a bought list, track every open, send seven follow-ups — is dead. And it deserves to be.
+
+The landscape in 2026 looks fundamentally different from even two years ago. Google and Microsoft have tightened sender requirements. AI-generated spam has flooded inboxes, making recipients more skeptical than ever. And the tools available to do outreach *well* have gotten dramatically better.
+
+We've spent the last year refining our own outreach processes — both for deal sourcing and for connecting with founders who might be open to a conversation. Here's what actually works.
+
+## The foundation: deliverability infrastructure
+
+None of your messaging matters if your emails land in spam. Before writing a single outreach email, the infrastructure has to be airtight.
+
+### Domain and inbox setup
+
+The first rule is non-negotiable: **never use your primary domain for cold outreach.** One spam complaint on your main domain can tank deliverability for your entire organization — including transactional emails to existing customers.
+
+Instead, set up secondary domains. For any meaningful volume, you'll want 10+ secondary domains, each with 2-3 inboxes maximum. The math works like this:
+
+- **Sends per inbox per day:** 15-30 maximum (the old "50+" advice will get you flagged)
+- **Inboxes per domain:** 2-3
+- **So per domain:** 30-90 sends/day
+- **For 500 sends/day:** ~6-8 domains minimum
+
+### Authentication is mandatory
+
+Every domain needs all three authentication protocols configured *before* your first send:
+
+- **SPF** (Sender Policy Framework) — tells receiving servers which IPs are authorized to send on your behalf
+- **DKIM** (DomainKeys Identified Mail) — cryptographically signs your emails to prove they haven't been tampered with
+- **DMARC** (Domain-based Message Authentication) — tells receivers what to do with emails that fail SPF/DKIM checks
+
+Google and Microsoft now explicitly require all three. Missing even one dramatically increases your spam probability.
+
+### Warm-up is non-negotiable
+
+New inboxes need a minimum 21-day warm-up period (3-4 weeks is safer) before sending any cold emails. During warm-up, the inbox exchanges emails with a network of other inboxes to build sender reputation.
+
+Start at 2-3 emails per day and gradually ramp to your target volume. Tools like Instantly, Smartlead, and Warmbox automate this, but the timeline can't be shortcut.
+
+## The biggest shift: signal-based prospecting
+
+This is the single most important change in cold email strategy. The old model was simple: build a list of companies that fit your ideal customer profile, write a template, and blast it out. Response rates were 1-3%.
+
+Signal-based prospecting flips this. Instead of targeting everyone who *could* be a fit, you target people who are *showing intent right now*.
+
+### What signals look like
+
+The signals depend on your use case. For software acquisition outreach, the signals we watch include:
+
+- **App update frequency declining** — a founder shipping fewer updates might be running out of energy or resources
+- **Team size shrinking** — LinkedIn data showing reduced headcount
+- **Competitor acquisitions** — when one player in a space gets acquired, others start thinking about their options
+- **Pricing page changes** — can signal monetization struggles
+- **Founder activity shifts** — posting about burnout, new projects, or "what's next" on social media
+- **Review sentiment declining** — app store reviews trending negative suggest underinvestment
+
+### The impact on response rates
+
+The difference is dramatic. Generic cold email averages 3-4% reply rates. Signal-based outreach consistently delivers 15-25% reply rates. That's a 5-7x improvement — not from better copywriting, but from better *targeting*.
+
+The reason is simple: you're reaching people at the moment they're most receptive to your message.
+
+### Tools for signal detection
+
+The modern signal-based stack typically includes:
+
+- **Clay** or **Cargo** for data enrichment and workflow orchestration
+- **LinkedIn Sales Navigator** for people and company signals
+- **BuiltWith** or **Wappalyzer** for technology signals
+- **Google Alerts** and **Mention** for news and social signals
+- **App store monitoring** tools for update frequency and review trends
+
+The investment in tooling pays for itself many times over in response quality.
+
+## Writing emails that get replies
+
+Once you're reaching the right people at the right time, the email itself needs to earn a response. Here's what the data says works in 2026.
+
+### Keep it short
+
+The optimal email length is 50-125 words, with under 80 being the sweet spot. Every word needs to earn its place.
+
+This is counterintuitive for complex pitches. But the goal of the first email isn't to close a deal — it's to start a conversation. Everything that doesn't serve that goal is noise.
+
+### Plain text only
+
+No HTML templates. No images. No fancy formatting. Plain text emails look like one human wrote them to another human, which is exactly the signal you want to send.
+
+Bold claim backed by data: turning off open tracking alone can improve reply rates by up to 68%. Tracking pixels add HTML that spam filters detect, and they signal "mass email" to increasingly sophisticated filtering algorithms.
+
+### The anatomy of a strong cold email
+
+**Subject line:** 3-6 words, all lowercase, no punctuation. It should look like something a colleague would write. "quick question about [product name]" outperforms "Exciting Partnership Opportunity!!!" by an order of magnitude.
+
+**Opening line:** Reference something specific about the recipient. Not their company's "impressive growth" — something only someone who did real research would know. A recent feature launch, a specific review, a conference talk.
+
+**Value proposition:** One or two sentences about what you can do for them. Focus on their problem, not your solution.
+
+**CTA:** Ask for something small and low-commitment. "Would it be worth a 15-minute conversation?" works. "Want me to share how we've helped similar companies?" is even better. Never lead with "Can we hop on a call?" — it's the most-ignored CTA in cold email.
+
+### Sequence design
+
+The days of 7-12 email sequences are over. Modern best practice is 3-5 emails total:
+
+- **Email 1:** Lead with value and the signal that prompted your outreach
+- **Email 2 (3-4 days later):** Different angle, additional value
+- **Email 3 (5-7 days later):** Brief, direct follow-up
+- **Email 4 (optional, 7-10 days):** Breakup email or new value piece
+
+Each email should be self-contained — don't reference previous emails with "Just following up on my last email." Nobody likes being reminded they ignored you.
+
+## Cold email for app acquisition
+
+Our specific use case — reaching founders about potential acquisitions — has its own set of best practices.
+
+### Lead with respect
+
+Founders built something they care about. The email needs to acknowledge that immediately. Generic "we want to buy your company" messages get deleted. Specific observations about their product — what works well, what differentiates it, what you admire — earn attention.
+
+### Confidentiality is paramount
+
+Many founders haven't told anyone they're considering a sale. Your email needs to make it clear that the conversation is confidential and there's no pressure.
+
+### Offer value first
+
+The most effective CTA we've found isn't "let's discuss an acquisition." It's offering something useful with no strings attached:
+
+- A free market analysis or competitive landscape overview
+- Revenue benchmarking data for their category
+- A confidential valuation estimate
+
+This reframes the relationship from "buyer trying to buy" to "knowledgeable partner offering perspective."
+
+### Think long-term
+
+The best acquisitions come from relationships built over 6-18 months, not from a single email. The first email is the start of a relationship, not a transaction. Many founders we've eventually worked with initially responded with "not now" — and we respected that completely.
+
+## Key benchmarks for 2026
+
+For anyone running cold outreach, here are the numbers to measure against:
+
+| Metric | 2026 Standard |
+|--------|---------------|
+| Average reply rate | 3-5% (generic) |
+| Signal-based reply rate | 15-25% |
+| Optimal email length | 50-125 words |
+| Sequence length | 3-5 emails |
+| Max sends per inbox/day | 15-30 |
+| Warm-up period | 21+ days |
+| Bounce rate limit | < 2% |
+| Spam complaint limit | < 0.1% |
+
+## The bottom line
+
+Cold email in 2026 rewards precision over volume. The playbook is clear: build proper infrastructure, target signals not lists, write short human emails, and think in relationships not transactions.
+
+The irony is that as AI makes it cheaper to send more emails, the winners are the teams sending *fewer* but *better* ones. Quality outreach — to the right person, at the right time, with the right message — remains one of the most effective channels for starting meaningful business conversations.
+
+---
+
+*We practice what we preach. If you've received an email from us, it's because we noticed something specific about your product and genuinely believe a conversation could be valuable. [Learn more about how we work](/contact).*
+    `,
+  },
 ]
+
